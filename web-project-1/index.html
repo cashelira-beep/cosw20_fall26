@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Motorcycle Survey Form</title>
+  </head>
+  <link rel="stylesheet" href="styles.css">
+  <body>
+    <header>
+    <main>
+    <h1 id="title">Motorcycle Survey Form</h1>
+    <img src="https://images.pexels.com/photos/8977184/pexels-photo-8977184.jpeg"></img>
+    <p id="description">Please take the time to take this survey about motorcycles.</p>
+    <form id="survey-form" method="post" action="">
+      <label id="name-label" for="name">Name</label>
+      <input placeholder="Enter your name" id="name" type="text" required></input> <br>
+
+       <label id="email-label" for="email">Email</label>
+      <input placeholder="Enter your Email" id="email" type="email" required></input> <br>
+      
+      <label id="number-label" for="number">Age(optional)</label>
+      <input placeholder="Enter age" type="number" id="number" name="age" min="16" max="100"></input> <br>
+
+      <p>What is your skill level as of 2026?</p>
+      
+      <p>
+      <select id="dropdown" name="Select your Skill Level">
+        <option value="Skill Level">Select your skill level</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Beginner">Proficient</option>
+        <option value="Expert">Expert</option>
+      </select>
+      </p>
+        
+      <p>Would you recommend riding motorcycles to friends or family?</p>
+        
+      <p>
+          <input type="radio" id="html" name="fav_language" value="HTML">
+          <label for="Yes">Yes</label><br>
+          <input type="radio" id="css" name="fav_language" value="CSS">
+          <label for="Maybe">Maybe</label><br>
+          <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+          <label for="No">No</label>
+
+      <p>How did you get into riding?</p>
+      <p>
+      <select id="dropdown" name="Select how you got into riding">
+        <option value="How did you get into riding?">Tell us how you got into riding</option>
+        <option value="Friends who ride">Friends who ride</option>
+        <option value="Family who rides">Family who rides</option>
+        <option value="Internet (Youtube, instagram, tiktok, etc)">Internet (Youtube, instagram, tiktok, etc)</option>
+        <option value="Other">Other</option>
+      </select>
+      </p>
+
+      <p>What kind of bikes would you like to see more of?</p>
+      <p>
+        <input type="checkbox" id="sportbikes" name="sport_bikes" value="bike"></input>
+        <label for="Sport Bikes">Sport Bikes</label><br>
+        <input type="checkbox" id="nakedbikes" name="naked_bikes" value="bike2"></input>
+        <label for="Naked/Hyper Naked Bikes">Naked/Hyper Naked Bikes</label><br>
+        <input type="Checkbox" id="caferacers" name="cafe_racers" value="bike3"></input>
+        <label for="Cafe Racers">Cafe Racers</label>
+        <input type="Checkbox" id="advbikes" name="adv_bikes" value="bike4"></input>
+        <label for="Adventure Bikes">Adventure Bikes</label>
+        <input type="Checkbox" id="cruisers" name="cruisers" value="bike5"></input>
+        <label for="Cruisers">Cruisers</label>
+      </p>
+
+
+        <p>Anything to add, comments or suggestions for me?</p>
+        <textarea>Enter comments or suggestions here...</textarea><br>
+        <input type="submit" id="submit" value="Submit">
+      </form>  
+    </main>
+  <footer>
+  </p> Cash Lira September, 15 2026 COSW 20 Web Project 1</p>
+  </footer>
+  </body>
+</html>

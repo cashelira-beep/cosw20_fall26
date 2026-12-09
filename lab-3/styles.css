@@ -1,0 +1,16 @@
+* {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+h1 {
+  color: darkslategray;
+}
+h2 {
+  color: darkslategray;
+}
+* {
+  line-height: 150%;
+}
+body {
+  text-align: center;
+  background-color: antiquewhite;
+}

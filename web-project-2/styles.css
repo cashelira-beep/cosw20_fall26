@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+
+*{
+  font-family: "Caprasimo", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  line-height: 1.5;
+  background-color: #c1292e;
+  color: ivory;
+}
+
+/*Header Logo/URL stuff*/
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: ivory;
+  text-decoration: none;
+  margin-right: auto;
+  color: #eec170;
+  display: flex;
+  margin-bottom: auto;
+  gap: 12px;
+  text-decoration: none;
+  align-items: center;
+}
+.logo-main{
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.logo-sub{
+  font-size: .9rem;
+  text-transform: uppercase;
+  letter-spacing: .15em;
+  color: #eec170;
+}
+
+
+header{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+nav ul{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a{
+  text-decoration: none;
+}
+
+a{
+  color: ivory;
+}
+
+a:hover, a:focus {
+  color: #eec170;
+}
+
+header, footer {
+  background-color: #c1292e;
+  padding: 16px 32px;
+}
+
+/*End Header Logo/URL Stuff*/
+
+/*Hero (middle stuff) */
+.hero {
+  padding: 32px;
+  background-color: white;
+  background-image: linear-gradient(90deg, rgb(10 10 20 / .85), rgb(10 10 20 / .2)), url("images/UNO_2.png");
+  background-size: cover;
+  background-position: center;
+  color: ivory;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+.hero p{
+  display: inline-block;
+  background-color:rgba(82, 74, 74, 0.5);
+  padding: 8px 18px;
+  border-radius: 15px;
+  color: beige;
+}
+
+.hero h1{
+  margin-bottom: -10px;
+}
+
+.btn{
+  background-color: #EEC170;
+  display: inline-block;
+  color: #14141c;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn:hover{
+  background-color: #e0c89c;
+  color: #14141c;
+
+}
+
+.hero-2{
+  order: 2;
+  flex: 1 1 240px;
+}
+/* End hero (middle stuff) */
+/*Cards*/
+#playing-cards{
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  padding: 28px 12px;
+  max-width: 600px;
+}
+
+.card-1{
+  background-image: url("images/Green_1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-2{
+  background-image: url("images/Blue_+2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-3{
+  background-image: url("images/Skip.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-4{
+  background-image: url("images/Reverse.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-5{
+  background-image: url("images/+4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-6{
+  background-image: url("images/Wild.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 160px;
+  height: 245px;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .50);
+  margin: 5px;
+}
+
+.card-1, .card-2, .card-3, .card-4, .card-5, .card-6{
+  transition: transform .2s ease, box-shadow .2ease;
+   flex: 0 0 160px;
+  width: 160px;
+  height: 245px;
+}
+
+.card-1:hover, .card-2:hover, .card-3:hover, .card-4:hover, .card-5:hover, .card-6:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, .50);
+}
+/*End Cards*/
+
+/*Side part*/
+aside{
+  flex: 0 0 650px;
+  order: -1;
+  background-color: #1f1a1c;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.50);
+  border-top: 4px solid #018e42;
+  align-self: flex-start;
+}
+
+aside:hover{
+  background-color: #342B2F;
+}
+
+aside h2{
+  color: #018e42;
+  padding-bottom: 8px;
+  border-bottom: 2px solid rgba(255, 255, 255, .25);
+}
+
+aside h3,p{
+  color: beige;
+}
+/*End side part*/
+/*Design*/
+.layout{
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  padding: 32px;
+  width: 100%;
+  margin: 0 auto;
+}
+/*End Design*/
+
+
+/*Body*/
+h1{
+  display:flex;
+  justify-content: flex-start;
+}
+
+
+.card{
+  display: flex;
+  justify-content: space-between;
+  width: 160px;
+  height: 245px;
+}
+
+.left{
+  display: flex;
+  align-self: flex-start;
+}
+
+.middle{
+  display: flex;
+  align-self: center;
+  flex-direction: column
+}
+
+.right{
+  display: flex;
+  align-self: flex-end;
+}
+/*End Body*/
+/*Footer*/
+footer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+footer:hover{
+  background-color: #c43c40;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+/*End Footer*/
+
+/*Notes: This was extremely hard and annoying to get working with the freecodecamp rules with what I wanted to do with the website.*/
+
+
+
+

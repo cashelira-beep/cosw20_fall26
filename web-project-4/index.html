@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <main id="main-doc">
+        
+      <nav id="navbar">
+        <header class="logo">GitHub</header>
+        <a href="#to_start" class="nav-link">To Start</a><br>
+        <a href="#creating_repositories" class="nav-link">Creating Repositories</a><br>
+        <a href="#managing_code" class="nav-link">Managing Code</a><br>
+        <a href="#getting_code_to_and_from_github" class="nav-link">Getting code to and from GitHub</a><br>
+        <a href="#sharing_your_code_and_collaborating" class="nav-link bottom">Sharing your code and collaborating</a><br>
+      </nav>
+      
+      <section class="main-section" id="to_start">
+          <header class="start">
+            To Start
+          </header>
+          <hr>
+          <img src="images/github-full.png" alt="github logo"/>
+          
+          <p>
+            GitHub is a website for storing, sharing, and working with others on code. It's built on Git, an open-source tool, and it's a version control system that tracks changes to files, which helps a lot when a lot of people edit the same files at once.
+          </p>
+          <p>
+            It merges your changes back into the main copy without disrupting anyone else's updates. Most people do their work on their own computer and then sync whatever changes they made with the central "remote" repository on GitHub. Additionally, features like pull requests help manage the flow of changes.
+          </p>
+        </section>
+
+        <section class="main-section" id="creating_repositories">
+          <header>
+            Creating Repositories
+          </header>
+          <p>
+            A repository is where you store you code, files, and each of the files revision history. It can have multiple collaborators, which you can make public, internal, or private. 
+          </p>
+          <p>
+            To make one, select the new-item menu in the upper-right corner of any page, click "New Repository", and give it a name. you can add a README file at creation, along with options like a license file, but none of these are really necessary, just optional. The first commit is like a snapshot of every file in your project at a given moment, you can also do this with the GitHub CLI.
+          </p>
+        </section>
+ 
+        <section class="main-section" id="managing_code">
+          <header>
+            Managing Code
+          </header>
+          <p>
+            The main workflow is called GitHub flow, which is a lightweight, branch-based workflow that is useful for everyone, not just developers.
+          </p>
+          <p>
+            The workflow goes as such:
+          </p>
+          <ul>
+            <li>
+              <p><strong>Start a branch:</strong> A branch gives you space to work without affecting the default branch, and it gives collaborators a chance to review your work.</p>
+            </li>
+
+            <li>
+              <p><strong>Make Commits:</strong> Saved changes are called commits, and each has a message explaining why the change was made.</p>
+            </li>
+
+            <li>
+              <p><strong>Open a pull request:</strong> Pull requests let you propose, review, and merge code changes. You can mark one as a draft if you want early feedback, and GitHub warns you about any conflicts you might have that need to be resolved before merging.</p>
+            </li>
+
+            <li>
+              <p><strong>Merge & clean up:</strong> Merging applys your changes to the default branch, and GitHub keeps the comment and comment history. After you merge, you should delete the branch to show that the work is done, and to prevent anyone from accidentally using an old branch.</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="main-section" id="getting_code_to_and_from_github">
+          <header>
+            Getting code to and from GitHub
+          </header>
+          <p>
+            If you already made the code and it's on your computer, you can run <code>git init</code> then <code>git add</code> and <code>git commit</code>, then use <code>gh repo create</code> with the GitHub CLI. You can also do it by hand, by adding a remote with <code>git remote add origin</code> and pushing it with [git push origin main]. If you'd rather use a visual tool, Visual Studio Code has a "publish to github" button. There is also an option for projects that might live somewhere else. If the code you want to use is in another version control system, GitHub importer can bring over commits aswell as history.
+          </p>
+          <p>
+            If you want to get the code from GitHub, like copying someone elses repository, you can download a zip snapshot, clone the repository to get a full copy with all versions using Git, or fork it to create a new linked repository under your account. If you don't need version control, you can download it, but if you want to build on the project or propose changes to the original code, you can fork it.
+          </p>
+        </section>
+
+        <section class="main-section" id="sharing_your_code_and_collaborating">
+          <header>
+            Sharing your code and collaborating
+          </header>
+          <p>
+            When you create a repository, you choose whether it's public or private. Organization repositories can also be interal. Private repositories are limited to you and whoever you share it to. For a repository you own, you can share collaborator access with others. For an organization's repository though, you give member access permisions.
+          </p>
+          <p>
+            Issues collect feedback, report bugs, and organize tasks, while pull requests propose changes that someone wants to make. Branch protection can block merging until a set number of approving reviews, or a review from a specific team. GitHub Pages can turn a repository into a live website with no separate hosting.
+          </p>
+          <ul>
+            <li>
+              <p>A release packages your software with notes and links to files so that other people can download and use it. Releases are built on Git tags, which mark a specific point in the repository's history.</p>
+            </li>
+          </ul>
+        </section>
+      </main>
+      <hr class=foot_hr>
+      <footer>
+        Cash Lira, COSW 20, Fall-November 19th
+      </footer>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Limelight&family=Revalia&display=swap');
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+caption{
+text-align: left;
+padding: 10px;
+}
+
+table{
+  padding: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+tr[class="read"]{
+  background-image: linear-gradient(to right, #6E9075, white);
+}
+
+tr[class="to-read"]{
+  background-image: linear-gradient(to right, #F3DE8A, white);
+}
+
+tr[class="in-progress"]{
+  background-image: linear-gradient(to right, #EB9486, white);
+}
+
+span{
+  display: inline-block;
+}
+
+span[class="status"],
+span[class^="rate"]{
+  height: 1.5em;
+  width: 7em;
+  padding: 2px 6px;
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid #F3DE8A;
+  background-image: linear-gradient(white, #F3DE8A);
+  border-radius: 8px;
+}
+
+tr[class="read"] span[class="status"]{
+  border: 2px solid #6E9075;
+  background-image: linear-gradient(rgb(255, 255, 255), #6E9075 );
+  border-radius: 8px;
+}
+
+tr[class="in-progress"] span[class="status"]{
+  border: 2px solid #EB9486;
+  background-image: linear-gradient(rgb(238, 238, 238), #EB9486);
+  border-radius: 8px;
+}
+
+span[class^="rate"] > span{
+  border: 1px solid darkslateblue;
+  border-radius: 50%;
+  margin: 2px;
+  height: 14px;
+  width: 14px;
+  background-color: white;
+}
+
+span[class~="one"] :first-child {
+  background-image: linear-gradient(#588B8B, #3C787E)
+}
+
+span[class~="two"] :nth-child(-n+2) {
+  background-image: linear-gradient(#588B8B, #3C787E)
+}
+
+span[class~="three"] span{
+  background-image: linear-gradient(#588B8B, #3C787E)
+}
+
+thead{
+  background-color: #272838;
+  color: ivory;
+}
+
+td{
+  margin: 400px;
+  height: auto;
+  width: 100px;
+  padding: 15px;
+}
+
+h1{
+  font-family: "Limelight", sans-serif;
+}
+
+body{
+  font-family: "Revalia", sans-serif;
+}
+
+img{
+  width: 30%;
+  height:auto;
+  border-radius: 4px;
+}

@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+  box-sizing: border-box;
+}
+
+:root{
+  --nav-color: #2B2D31;
+  --nav-color-2: #ffffff;
+  --nav-general: #e6ad63;
+  --main-text: #24292E;
+  --main-bg: rgb(247, 239, 213);
+}
+
+.logo{
+  padding-top: 20px;
+  padding-bottom: 30px;
+  display: grid;
+  padding-left: 15px;
+  color: var(--nav-general);
+}
+
+.start{
+  padding-top: 20px;
+}
+
+main > nav{
+  display: grid;
+  top: 0;
+  left: 0;
+  width: 300px;
+  grid-column: 1 / -1;
+  grid-row: 1fr;
+  position: fixed;
+}
+
+.nav-link{
+  display: block;
+  border-top: 1px solid var(--nav-general);
+  justify-self: stretch;
+  width: 100%;
+  text-decoration: none;
+  cursor: pointer;
+  columns: auto;
+  text-align: left;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  color: var(--nav-general);
+}
+
+.bottom{
+  border-bottom: 1px solid var(--nav-general);
+  padding-bottom: 20px;
+}
+
+main{
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  background: linear-gradient(to right, var(--nav-color) 305px, var(--nav-color-2) 300px);
+}
+
+body{
+ margin: 0;
+ display: grid;
+ background-color: var(--main-bg);
+}
+
+img{
+  display: grid;
+  justify-self: stretch;
+  max-width: 45%;
+  
+}
+
+main > section{
+  grid-column: 2 / -2;
+  border-left: 5px double gray;
+  color: var(--main-text);
+  padding-right: 20px;
+  background-color: var(--main-bg);
+}
+
+header{
+  font-size: 55px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  font-family: "Archivo Black", sans-serif;
+}
+
+p{
+  font-size: 27px;
+  padding-left: 40px;
+  font-family: "PT Sans", sans-serif;
+}
+
+ul{
+  font-size: 20px;
+  padding-left: 80px;
+}
+
+hr{
+  width: 100%;
+}
+
+footer{
+  text-align: right;
+  font-size: 20px;
+  color: var(--nav-general);
+  padding: 0;
+  margin: 0;
+  background-color: var(--nav-color);
+}
+
+.foot_hr{
+  background-color: var(--nav-color);
+  margin: 0;
+  padding: 0;
+}
+
+
+
+
+@media (max-width: 768px){
+  main{
+    grid-template-columns: 1fr;
+    background: var(--nav-color);
+  }
+
+  main > nav{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    width: auto;
+    justify-self: stretch;
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr;   /* was 1fr 1fr */
+    background-color: var(--nav-color);
+    text-align: center;
+  }
+
+  .nav-link{
+    padding: 12px 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .logo{
+    grid-column: 1 / -1;
+    padding: 10px 15px;
+  }
+
+
+  .bottom{
+    grid-column: 1 / -1;
+    padding-bottom: 12px;
+  }
+
+  main > section{
+    grid-column: 1; 
+    border-left: none;
+    padding-left: 0;
+  }
+
+  header{
+    font-size: 32px;
+  }
+
+  p{
+    font-size: 18px;
+    padding-left: 15px;
+  }
+
+  ul{
+    font-size: 16px;
+    padding-left: 40px;
+  }
+
+  img{
+    max-width: 100%;
+  }
+
+  footer{
+    font-size: 14px;
+  }
+}

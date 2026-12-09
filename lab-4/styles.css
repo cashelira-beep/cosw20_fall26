@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Isometra&family=Lora:ital,wght@0,400..700;1,400..700&family=Oxygen:wght@300;400;700&display=swap')
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0; 
+}
+
+/*set the default styles for the body*/
+body{
+    font-family: Arial, Helvetica, sans-serif
+    line-height:1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color: black;
+    background-color: #B3AF8F;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    text-decoration:none;
+
+}
+
+header {
+    background-color: #475841;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.site-logo{
+    color: black;
+    display:flex;
+    align-items: center;
+    gap: 0.75rem;
+    
+}
+
+.site-logo-icon{
+    width: 65px;
+    height:65px;
+}
+
+.site-logo__name{
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: "Archivo", sans-serif;
+  
+}
+/*nav styling*/    
+
+ul{
+    background-color: #BFB8AD;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 0.75rem;
+}
+
+nav a{
+    color: black;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-family: "Oxygen", sans-serif;
+  font-weight: 550;
+  font-style: normal;
+}
+
+nav a:hover{
+    background: gray;
+}
+
+/*main menu styling*/
+main{
+    padding: 1.5rem;
+}
+ 
+h1{
+    text-align: center;
+    color: black;
+    margin: 1.5rem;
+    font-family: "Oxygen", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+
+ }
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+}
+
+section{
+    background: #BFB8AD;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    flex: 1 1 300px; /*this line makes it responsive and good for any screen size*/
+    color: black;
+    text-align: center;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    font-family: "Oxygen", sans-serif;
+  font-weight: 350;
+  font-style: normal;
+}
+
+p{
+    padding: 1rem;
+    font-family: "Oxygen", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+section:hover{
+    background: lightgray;
+}
+
+/*footer styling*/
+footer{
+    background: #475841;
+    color: black;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+
+}
+
+footer:hover{
+    background:gray;
+}
